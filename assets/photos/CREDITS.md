@@ -1,0 +1,74 @@
+# Photo credits
+
+All photos are released under CC0 1.0 (public domain dedication) via StockSnap.io and were located with the Openverse API. Attribution is not required but is recorded here. Images were resized to max 1400px.
+
+| File | Title | Source | Licence |
+|---|---|---|---|
+| fashion-store-homepage-0.jpg | Fashion Model | https://stocksnap.io/photo/fashion-model-X1FOJTVTIQ | CC0 1.0 |
+| fashion-store-homepage-1.jpg | Woman Dress | https://stocksnap.io/photo/woman-dress-KDQ60E3BPD | CC0 1.0 |
+| fashion-store-homepage-2.jpg | Suit Jacket | https://stocksnap.io/photo/suit-jacket-J18ZCO3IPA | CC0 1.0 |
+| fashion-store-homepage-3.jpg | Handbag Leather | https://stocksnap.io/photo/handbag-leather-Z9ESJO45V5 | CC0 1.0 |
+| fashion-store-homepage-4.jpg | Bluesky Boots | https://stocksnap.io/photo/bluesky-boots-IO0UJ7FYCA | CC0 1.0 |
+| luxury-fragrance-store-0.jpg | Woman Smelling | https://stocksnap.io/photo/woman-smelling-9CRHFTVT8V | CC0 1.0 |
+| luxury-fragrance-store-1.jpg | Perfume Bottle | https://stocksnap.io/photo/perfume-bottle-0BZ1W3NNQK | CC0 1.0 |
+| luxury-fragrance-store-2.jpg | Bottle Perfume | https://stocksnap.io/photo/bottle-perfume-CV6AI5T3K5 | CC0 1.0 |
+| luxury-fragrance-store-3.jpg | Candles Light | https://stocksnap.io/photo/candles-light-W1MD6OXURG | CC0 1.0 |
+| luxury-fragrance-store-4.jpg | Wellness Cosmetics | https://stocksnap.io/photo/wellness-cosmetics-QGRV9ZQ8U6 | CC0 1.0 |
+| electronics-store-0.jpg | Woman Headphones | https://stocksnap.io/photo/woman-headphones-NOLZXJLYKF | CC0 1.0 |
+| electronics-store-1.jpg | Smartphone Mobile | https://stocksnap.io/photo/smartphone-mobile-IU6HNPC2NT | CC0 1.0 |
+| electronics-store-2.jpg | Speaker Dock | https://stocksnap.io/photo/speaker-dock-0NX3NZ7SDW | CC0 1.0 |
+| electronics-store-3.jpg | Macbook Laptop | https://stocksnap.io/photo/macbook-laptop-DWLWL9USBG | CC0 1.0 |
+| electronics-store-4.jpg | Smartwatch Gps | https://stocksnap.io/photo/smartwatch-gps-XW2IM1GSYM | CC0 1.0 |
+| furniture-store-0.jpg | Living Room | https://stocksnap.io/photo/living-room-BI0P6D3WL9 | CC0 1.0 |
+| furniture-store-1.jpg | Vintage Chair | https://stocksnap.io/photo/vintage-chair-SHE40GOPPL | CC0 1.0 |
+| furniture-store-2.jpg | Lamps Lights | https://stocksnap.io/photo/lamps-lights-184CEE6460 | CC0 1.0 |
+| furniture-store-3.jpg | Chair Sofa | https://stocksnap.io/photo/chair-sofa-MKS04VX682 | CC0 1.0 |
+| furniture-store-4.jpg | Wooden Table | https://stocksnap.io/photo/wooden-table-N8AL3H6DFP | CC0 1.0 |
+| skincare-split-store-0.jpg | Beauty Skincare | https://stocksnap.io/photo/beauty-skincare-LRSAT4NCLS | CC0 1.0 |
+| skincare-split-store-1.jpg | Cosmetics Care | https://stocksnap.io/photo/cosmetics-care-GZAJOCOQCW | CC0 1.0 |
+| skincare-split-store-2.jpg | Beauty Skincare | https://stocksnap.io/photo/beauty-skincare-0Q23V7QFR8 | CC0 1.0 |
+| skincare-split-store-3.jpg | Towels Dresser | https://stocksnap.io/photo/towels-dresser-6G6F0R60R3 | CC0 1.0 |
+| skincare-split-store-4.jpg | Woman Skin | https://stocksnap.io/photo/woman-skin-JF6DZWDDO3 | CC0 1.0 |
+| fine-jewellery-showcase-0.jpg | Hands Rings | https://stocksnap.io/photo/hands-rings-6UB9F6E2HT | CC0 1.0 |
+| fine-jewellery-showcase-1.jpg | Key Necklace | https://stocksnap.io/photo/key-necklace-HTOTME2TTP | CC0 1.0 |
+| fine-jewellery-showcase-2.jpg | Hand Jewelry | https://stocksnap.io/photo/hand-jewelry-VHIX76K7EH | CC0 1.0 |
+| fine-jewellery-showcase-3.jpg | People Woman | https://stocksnap.io/photo/people-woman-GCCXOL1RI4 | CC0 1.0 |
+| fine-jewellery-showcase-4.jpg | Bracelet Forest | https://stocksnap.io/photo/bracelet-forest-RNURXWM3MN | CC0 1.0 |
+| lifestyle-bento-store-0.jpg | Candles Flames | https://stocksnap.io/photo/candles-flames-EZ95OEOSLM | CC0 1.0 |
+| lifestyle-bento-store-1.jpg | Cup Mug | https://stocksnap.io/photo/cup-mug-884KIHU30I | CC0 1.0 |
+| lifestyle-bento-store-2.jpg | Notebook Notepad | https://stocksnap.io/photo/notebook-notepad-816KPMNUS2 | CC0 1.0 |
+| lifestyle-bento-store-3.jpg | Plant Pot | https://stocksnap.io/photo/plant-pot-KMGC56X3AO | CC0 1.0 |
+| lifestyle-bento-store-4.jpg | Woman Holding | https://stocksnap.io/photo/woman-holding-ZVT1YWNLYN | CC0 1.0 |
+| sneaker-product-detail-0.jpg | Guy Man | https://stocksnap.io/photo/guy-man-MSP33VQB9F | CC0 1.0 |
+| sneaker-product-detail-1.jpg | Clothes Sneakers | https://stocksnap.io/photo/clothes-sneakers-1U68PK9DJ0 | CC0 1.0 |
+| sneaker-product-detail-2.jpg | White Sneakers | https://stocksnap.io/photo/white-sneakers-SLQUL1BR5B | CC0 1.0 |
+| sneaker-product-detail-3.jpg | Nike Sneakers | https://stocksnap.io/photo/nike-sneakers-PNF27F144F | CC0 1.0 |
+| sneaker-product-detail-4.jpg | Running Shoes | https://stocksnap.io/photo/running-shoes-645GI8G1W4 | CC0 1.0 |
+| shopping-homepage-0.jpg | Ecommerce Shopping | https://stocksnap.io/photo/ecommerce-shopping-RZWM4T2UAD | CC0 1.0 |
+| shopping-homepage-1.jpg | Fruit Vegetables | https://stocksnap.io/photo/fruit-vegetables-F8B73CPSBK | CC0 1.0 |
+| shopping-homepage-2.jpg | Coffee Beans | https://stocksnap.io/photo/coffee-beans-X2JNLNHCT9 | CC0 1.0 |
+| shopping-homepage-3.jpg | Leather Bag | https://stocksnap.io/photo/leather-bag-TWZY88E7YH | CC0 1.0 |
+| shopping-homepage-4.jpg | Sunglasses Summer | https://stocksnap.io/photo/sunglasses-summer-EVAARS1W4M | CC0 1.0 |
+| minimal-object-catalogue-0.jpg | House Plant | https://stocksnap.io/photo/house-plant-MUNCW5ZFUZ | CC0 1.0 |
+| minimal-object-catalogue-1.jpg | Flower Vase | https://stocksnap.io/photo/flower-vase-TKT8BUD2H6 | CC0 1.0 |
+| minimal-object-catalogue-2.jpg | Watch Time | https://stocksnap.io/photo/watch-time-3B930640FA | CC0 1.0 |
+| minimal-object-catalogue-3.jpg | Hands Ring | https://stocksnap.io/photo/hands-ring-S5UT5T2IE3 | CC0 1.0 |
+| minimal-object-catalogue-4.jpg | Headphones Music | https://stocksnap.io/photo/headphones-music-UXKE7VWPCY | CC0 1.0 |
+| minimal-object-catalogue-5.jpg | Glass Water | https://stocksnap.io/photo/glass-water-SVHF6MUWVZ | CC0 1.0 |
+| minimal-object-catalogue-6.jpg | Office Desk | https://stocksnap.io/photo/office-desk-N7FUTW0RY5 | CC0 1.0 |
+| minimal-object-catalogue-7.jpg | Iphone Phone | https://stocksnap.io/photo/iphone-phone-70FE8C00C9 | CC0 1.0 |
+| fine-dining-restaurant-0.jpg | Eat Food | https://stocksnap.io/photo/eat-food-EWWJV5R5RR | CC0 1.0 |
+| fine-dining-restaurant-1.jpg | Fisherman Oyster | https://stocksnap.io/photo/fisherman-oyster-LT5LZ1SUBE | CC0 1.0 |
+| fine-dining-restaurant-2.jpg | Food Recipe | https://stocksnap.io/photo/food-recipe-G8QICMKLUV | CC0 1.0 |
+| fine-dining-restaurant-3.jpg | Wine Glass | https://stocksnap.io/photo/wine-glass-3CB891D3B1 | CC0 1.0 |
+| fine-dining-restaurant-4.jpg | Lights Lightbulbs | https://stocksnap.io/photo/lights-lightbulbs-G741OMOBO3 | CC0 1.0 |
+| neighbourhood-caf-0.jpg | Breakfast Food | https://stocksnap.io/photo/breakfast-food-OC8WX0E0X3 | CC0 1.0 |
+| neighbourhood-caf-1.jpg | Coffee Latte | https://stocksnap.io/photo/coffee-latte-LIB0TB3A8K | CC0 1.0 |
+| neighbourhood-caf-2.jpg | Breakfast Pancakes | https://stocksnap.io/photo/breakfast-pancakes-RLOLDF9IQ4 | CC0 1.0 |
+| neighbourhood-caf-3.jpg | Coffee Cafe | https://stocksnap.io/photo/coffee-cafe-8C35014CE3 | CC0 1.0 |
+| neighbourhood-caf-4.jpg | Croissant Coffee | https://stocksnap.io/photo/croissant-coffee-QJJJN8RWGX | CC0 1.0 |
+| pizza-ordering-0.jpg | Pizza Food | https://stocksnap.io/photo/pizza-food-R0YJRQ45E0 | CC0 1.0 |
+| pizza-ordering-1.jpg | Pizza Cheese | https://stocksnap.io/photo/pizza-cheese-9IKVHJPX82 | CC0 1.0 |
+| pizza-ordering-2.jpg | Pasta Flour | https://stocksnap.io/photo/pasta-flour-I4MIIMHZ5M | CC0 1.0 |
+| pizza-ordering-3.jpg | Salad Lettuce | https://stocksnap.io/photo/salad-lettuce-Z0133GNPXT | CC0 1.0 |
+| pizza-ordering-4.jpg | Pizza Food | https://stocksnap.io/photo/pizza-food-R926LU1YEA | CC0 1.0 |
