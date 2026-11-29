@@ -4,6 +4,8 @@ A static site (HTML5, CSS3, vanilla JavaScript; no build step, no backend).
 
 **Live site:** https://ahirejyoti.github.io/archetype/
 
+[![Archetype homepage: the "Explore. Discover. Build." hero, search bar, library stats and a gallery of design previews](docs/screenshot.jpg)](https://ahirejyoti.github.io/archetype/)
+
 ## Run it
 It's hosted on GitHub Pages from the `main` branch, so every push to `main` redeploys the live site within a minute or two.
 
