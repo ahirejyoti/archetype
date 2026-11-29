@@ -2,8 +2,12 @@
 
 A static site (HTML5, CSS3, vanilla JavaScript; no build step, no backend).
 
+**Live site:** https://ahirejyoti.github.io/archetype/
+
 ## Run it
-Open `index.html` in a browser. Alternatively, serve the folder with any static server (`npx serve .` or `python -m http.server`) so the clipboard API has a secure context. Copying still works over `file://` through a fallback.
+It's hosted on GitHub Pages from the `main` branch, so every push to `main` redeploys the live site within a minute or two.
+
+To run it locally, open `index.html` in a browser. Alternatively, serve the folder with any static server (`npx serve .` or `python -m http.server`) so the clipboard API has a secure context. Copying still works over `file://` through a fallback.
 
 ## Pages
 | Page | URL |
